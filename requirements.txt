@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+scrapy
+celery
+redis
+sqlalchemy
+psycopg2-binary
+python-dotenv
+jinja2
+requests
+beautifulsoup4

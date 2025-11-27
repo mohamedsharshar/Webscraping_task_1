@@ -1,0 +1,16 @@
+{
+  "data": {
+    "categories": {
+      "items": [
+        {
+          "id": 2,
+          "name": "Default Category",
+          "url_key": "default-category",
+          "url_path": null,
+          "children_count": "18",
+          "product_count": 20026
+        }
+      ]
+    }
+  }
+}

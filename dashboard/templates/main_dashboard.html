@@ -1,0 +1,90 @@
+{% extends "layout.html" %}
+
+{% block title %}
+مركز القيادة
+{% endblock %}
+
+{% block page_title %}
+مركز القيادة
+{% endblock %}
+
+{% block content %}
+<!-- قسم بطاقات الإحصائيات -->
+<div class="stats-grid">
+    <div class="stat-card success">
+        <i class="fas fa-boxes-stacked stat-card-icon"></i>
+        <div class="stat-card-info">
+            <h3>{{ total_products or '0' }}</h3>
+            <p>إجمالي كل المنتجات</p>
+        </div>
+    </div>
+    {% set colors = ['primary', 'warning', 'danger', 'info'] %}
+    {% set icons = ['fa-store', 'fa-cogs', 'fa-server', 'fa-database'] %}
+    {% for item in sites_list_with_stats %}
+        {% set color_class = colors[loop.index0 % colors|length] %}
+        {% set icon_class = icons[loop.index0 % icons|length] %}
+        <div class="stat-card {{ color_class }}">
+            <i class="fas {{ icon_class }} stat-card-icon"></i>
+            <div class="stat-card-info">
+                <h3>{{ item.product_count or '0' }}</h3>
+                <p>منتجات موقع {{ item.site.name }}</p>
+            </div>
+        </div>
+    {% endfor %}
+</div>
+
+<!-- <<<--- تعديل هنا: إضافة لوحة التحكم بالنشر ---<<< -->
+<div class="action-panel" style="margin-top: 40px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <h2>النشر إلى WooCommerce</h2>
+        <button class="run-button" id="publish-wc-button" onclick="startWooCommerceSync()">
+            <i class="fas fa-rocket"></i>
+            <span>بدء المزامنة والنشر</span>
+        </button>
+    </div>
+    <div id="publish-wc-status" style="text-align: center; padding: 10px; background-color: #f8f9fa; border-radius: 5px; min-height: 40px; line-height: 20px;">
+        الحالة: خامل
+    </div>
+</div>
+
+
+<!-- مركز التحكم بالمواقع -->
+<div class="action-panel" style="margin-top: 40px;">
+    <h2 style="margin-bottom: 20px;">التحكم في عمليات السحب</h2>
+    <table class="data-table" style="width: 100%;">
+        <thead>
+            <tr>
+                <th>اسم الموقع</th>
+                <th>عدد المنتجات</th>
+                <th>الحالة</th>
+                <th>الإجراء</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in sites_list_with_stats %}
+            <tr id="site-row-{{ item.site.name }}" data-task-id="{{ item.last_task_id or '' }}" data-initial-status="{{ item.initial_status }}">
+                <td><i class="fas fa-globe fa-fw" style="color: var(--primary-color);"></i> {{ item.site.name }}</td>
+                <td>{{ item.product_count }}</td>
+                <td class="status" id="status-{{ item.site.name }}">{{ item.initial_status_display }}</td>
+                <td>
+                    <button 
+                        class="run-button" 
+                        id="button-{{ item.site.name }}" 
+                        onclick="runSpider('{{ item.site.name }}')"
+                        {% if item.initial_status in ['PENDING', 'STARTED'] %}disabled{% endif %}
+                    >
+                        {% if item.initial_status in ['PENDING', 'STARTED'] %}
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <span>{{ item.initial_status_display }}</span>
+                        {% else %}
+                            <i class="fas fa-play"></i>
+                            <span>تشغيل</span>
+                        {% endif %}
+                    </button>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

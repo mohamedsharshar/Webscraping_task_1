@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}لوحة التحكم{% endblock %}</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', path='/style.css') }}">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <!-- ===== Sidebar ===== -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-cogs"></i>
+                <h2>لوحة التحكم</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="menu-item {% if request.url.path == '/' %}active{% endif %}">
+                        <a href="/">
+                            <i class="fas fa-tachometer-alt fa-fw"></i>
+                            <span>مركز القيادة</span>
+                        </a>
+                    </li>
+                    <li class="menu-item {% if request.url.path == '/products' %}active{% endif %}">
+                        <a href="/products">
+                            <i class="fas fa-box-open fa-fw"></i>
+                            <span>عرض كل المنتجات</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- ===== Main Content ===== -->
+        <main class="main-content">
+            <header class="main-header">
+                <h1>{% block page_title %} {% endblock %}</h1>
+                <div class="user-profile">
+                    <span>مرحباً، مدير النظام</span>
+                    <i class="fas fa-user-circle"></i>
+                </div>
+            </header>
+            
+            <div class="content-area">
+                <!-- =============================================================== -->
+                <!-- ==        هذا هو المكان الذي سيتم فيه حقن المحتوى        == -->
+                <!-- =============================================================== -->
+                {% block content %}{% endblock %}
+                <!-- =============================================================== -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="{{ url_for('static', path='/script.js') }}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

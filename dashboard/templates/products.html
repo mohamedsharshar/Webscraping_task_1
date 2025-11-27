@@ -1,0 +1,44 @@
+{% extends "layout.html" %}
+
+{% block title %}
+جميع المنتجات
+{% endblock %}
+
+{% block page_title %}
+جميع المنتجات المسحوبة
+{% endblock %}
+
+{% block content %}
+<div class="action-panel" style="padding: 25px;">
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>اسم المنتج</th>
+                <th>SKU</th>
+                <th>السعر</th>
+                <th>الفئة الرئيسية</th>
+                <th>البراند</th>
+                <th>رابط المصدر</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for product in products_list %}
+            <tr>
+                <td>{{ product.id }}</td>
+                <td>{{ product.name_ar }}</td>
+                <td>{{ product.sku or 'N/A' }}</td>
+                <td>{{ "%.2f"|format(product.price) if product.price is not none else 'N/A' }}</td>
+                <!-- --- <<< التعديل هنا: عرض الفئة العربية مع الإنجليزية كبديل >>> --- -->
+                <td>{{ product.main_category_ar or product.main_category_en or 'N/A' }}</td>
+                <!-- --- <<< التعديل هنا: عرض البراند العربي مع الإنجليزي كبديل >>> --- -->
+                <td>{{ product.brand_ar or product.brand_en or 'N/A' }}</td>
+                <td><a href="{{ product.product_url }}" class="table-link" target="_blank">
+                    <i class="fas fa-external-link-alt"></i> رابط
+                </a></td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

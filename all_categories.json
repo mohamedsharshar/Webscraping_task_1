@@ -1,0 +1,826 @@
+{
+  "data": {
+    "categories": {
+      "items": [
+        {
+          "id": 2,
+          "name": "Default Category",
+          "url_key": "default-category",
+          "url_path": null,
+          "children_count": "18",
+          "product_count": 20026,
+          "children": [
+            {
+              "id": 2473,
+              "name": "Clearance & Discontinued",
+              "url_key": "clearance-discontinued-products",
+              "url_path": "clearance-discontinued-products",
+              "product_count": 2078,
+              "children": [
+                {
+                  "id": 2476,
+                  "name": "Clearance Products",
+                  "url_key": "clearance-products",
+                  "url_path": "clearance-discontinued-products/clearance-products",
+                  "product_count": 1897
+                },
+                {
+                  "id": 2479,
+                  "name": "Discontinued Products",
+                  "url_key": "discontinued-products",
+                  "url_path": "clearance-discontinued-products/discontinued-products",
+                  "product_count": 181
+                }
+              ]
+            },
+            {
+              "id": 344,
+              "name": "Load Centers & Circuit Breakers",
+              "url_key": "load-centers-circuit-breakers",
+              "url_path": "load-centers-circuit-breakers",
+              "product_count": 1780,
+              "children": [
+                {
+                  "id": 386,
+                  "name": "Load Centers",
+                  "url_key": "load-centers",
+                  "url_path": "load-centers-circuit-breakers/load-centers",
+                  "product_count": 297
+                },
+                {
+                  "id": 383,
+                  "name": "Circuit Breakers",
+                  "url_key": "circuit-breakers",
+                  "url_path": "load-centers-circuit-breakers/circuit-breakers",
+                  "product_count": 1040
+                },
+                {
+                  "id": 389,
+                  "name": "Circuit Breaker Accessories",
+                  "url_key": "circuit-breaker-accessories",
+                  "url_path": "load-centers-circuit-breakers/circuit-breaker-accessories",
+                  "product_count": 247
+                },
+                {
+                  "id": 2640,
+                  "name": "SE 80% Discount ",
+                  "url_key": "se-80-discount",
+                  "url_path": "load-centers-circuit-breakers/se-80-discount",
+                  "product_count": 301
+                }
+              ]
+            },
+            {
+              "id": 362,
+              "name": "Electrical Switches & Sockets",
+              "url_key": "electrical-switches-sockets",
+              "url_path": "electrical-switches-sockets",
+              "product_count": 3951,
+              "children": [
+                {
+                  "id": 527,
+                  "name": "Switches & Sockets",
+                  "url_key": "switches-sockets",
+                  "url_path": "new-switches-sockets-floor-boxes/switches-sockets",
+                  "product_count": 3455
+                },
+                {
+                  "id": 533,
+                  "name": "Floor Boxes",
+                  "url_key": "floor-boxes",
+                  "url_path": "new-switches-sockets-floor-boxes/floor-boxes",
+                  "product_count": 144
+                },
+                {
+                  "id": 530,
+                  "name": "Industrial Plugs & Sockets",
+                  "url_key": "industrial-plugs-sockets",
+                  "url_path": "electrical-switches-sockets/industrial-plugs-sockets",
+                  "product_count": 320
+                },
+                {
+                  "id": 539,
+                  "name": "Electrical Extensions",
+                  "url_key": "electrical-extensions",
+                  "url_path": "new-switches-sockets-floor-boxes/electrical-extensions",
+                  "product_count": 24
+                },
+                {
+                  "id": 890,
+                  "name": "Bells",
+                  "url_key": "bells",
+                  "url_path": "electrical-switches-sockets/bells",
+                  "product_count": 6
+                },
+                {
+                  "id": 887,
+                  "name": "Patch Panels",
+                  "url_key": "patch-panels",
+                  "url_path": "electrical-switches-sockets/patch-panels",
+                  "product_count": 1
+                }
+              ]
+            },
+            {
+              "id": 353,
+              "name": "Cables & Wires",
+              "url_key": "cables-wires",
+              "url_path": "cables-wires",
+              "product_count": 1760,
+              "children": [
+                {
+                  "id": 1572,
+                  "name": "Live Cables Inventory",
+                  "url_key": "cables-ready-for-sale-now",
+                  "url_path": "cables-wires/cables-ready-for-sale-now",
+                  "product_count": 140
+                },
+                {
+                  "id": 506,
+                  "name": "American Standard Wires - THHN",
+                  "url_key": "american-standard-wires-thhn",
+                  "url_path": "new-cables-wires-accessories/american-standard-wires-thhn",
+                  "product_count": 60
+                },
+                {
+                  "id": 875,
+                  "name": "Flexible Cables",
+                  "url_key": "flexible-cables",
+                  "url_path": "new-cables-wires-accessories/flexible-cables",
+                  "product_count": 18
+                },
+                {
+                  "id": 500,
+                  "name": "Rubber Cables",
+                  "url_key": "rubber-cables",
+                  "url_path": "new-cables-wires-accessories/rubber-cables",
+                  "product_count": 52
+                },
+                {
+                  "id": 509,
+                  "name": "British Standard Wires - NYA",
+                  "url_key": "british-standard-wires-nya",
+                  "url_path": "new-cables-wires-accessories/british-standard-wires-nya",
+                  "product_count": 271
+                },
+                {
+                  "id": 491,
+                  "name": "Power Cables - Low Voltage (LV)",
+                  "url_key": "power-cables-lv",
+                  "url_path": "new-cables-wires-accessories/power-cables-lv",
+                  "product_count": 147
+                },
+                {
+                  "id": 494,
+                  "name": "Power Cables - Medium Voltage (MV)",
+                  "url_key": "power-cables-mv",
+                  "url_path": "cables-wires/power-cables-mv",
+                  "product_count": 13
+                },
+                {
+                  "id": 503,
+                  "name": "Special Cables",
+                  "url_key": "special-cables",
+                  "url_path": "cables-wires/special-cables",
+                  "product_count": 209
+                },
+                {
+                  "id": 512,
+                  "name": "Cable & Wire Accessories",
+                  "url_key": "cable-wire-accessories",
+                  "url_path": "cables-wires/cable-wire-accessories",
+                  "product_count": 961
+                },
+                {
+                  "id": 1578,
+                  "name": "Solar Cables",
+                  "url_key": "solar-cables",
+                  "url_path": "cables-wires/solar-cables",
+                  "product_count": 5
+                }
+              ]
+            },
+            {
+              "id": 359,
+              "name": "Conduits & Boxes",
+              "url_key": "conduits-boxes",
+              "url_path": "new-conduits-boxes",
+              "product_count": 2606,
+              "children": [
+                {
+                  "id": 521,
+                  "name": "Metal Conduits",
+                  "url_key": "metal-conduits",
+                  "url_path": "conduits-boxes/metal-conduits",
+                  "product_count": 137
+                },
+                {
+                  "id": 695,
+                  "name": "Metal Conduit Accessories",
+                  "url_key": "metal-conduit-accessories",
+                  "url_path": "new-conduits-boxes/metal-conduit-accessories",
+                  "product_count": 1735
+                },
+                {
+                  "id": 524,
+                  "name": "PVC & UPVC Conduits",
+                  "url_key": "pvc-conduits-accessories",
+                  "url_path": "new-conduits-boxes/pvc-conduits-accessories",
+                  "product_count": 112
+                },
+                {
+                  "id": 698,
+                  "name": "PVC & UPVC Conduit Accessories",
+                  "url_key": "pvc-upvc-conduit-accessories",
+                  "url_path": "new-conduits-boxes/pvc-upvc-conduit-accessories",
+                  "product_count": 250
+                },
+                {
+                  "id": 683,
+                  "name": "Boxes & Covers",
+                  "url_key": "boxes-covers",
+                  "url_path": "new-conduits-boxes/boxes",
+                  "product_count": 373
+                }
+              ]
+            },
+            {
+              "id": 347,
+              "name": "Safety & Isolator Switches",
+              "url_key": "protection",
+              "url_path": "new-protection",
+              "product_count": 404,
+              "children": [
+                {
+                  "id": 392,
+                  "name": "Safety Switches - GE",
+                  "url_key": "safety-switches",
+                  "url_path": "protection/safety-switches",
+                  "product_count": 92
+                },
+                {
+                  "id": 398,
+                  "name": "Isolator Switches",
+                  "url_key": "isolator-switches",
+                  "url_path": "new-protection/isolator-switches",
+                  "product_count": 312
+                }
+              ]
+            },
+            {
+              "id": 374,
+              "name": "Earthing & Lightning Equipment",
+              "url_key": "earthing-lighting-equipment",
+              "url_path": "earthing-lighting-equipment",
+              "product_count": 757,
+              "children": [
+                {
+                  "id": 1636,
+                  "name": "Earthing",
+                  "url_key": "earthing",
+                  "url_path": "earthing-lighting-equipment/earthing",
+                  "product_count": 283
+                },
+                {
+                  "id": 1642,
+                  "name": "Lightning",
+                  "url_key": "lightning",
+                  "url_path": "earthing-lighting-equipment/lightning",
+                  "product_count": 153
+                },
+                {
+                  "id": 1633,
+                  "name": "Weld & Accessories",
+                  "url_key": "weld-accessories",
+                  "url_path": "earthing-lighting-equipment/weld-accessories",
+                  "product_count": 320
+                }
+              ]
+            },
+            {
+              "id": 1571,
+              "name": "Fire Alarm Systems",
+              "url_key": "fire-alarm-system",
+              "url_path": "fire-alarm-system",
+              "product_count": 172,
+              "children": []
+            },
+            {
+              "id": 1630,
+              "name": "CCTV Systems",
+              "url_key": "cctv-systems",
+              "url_path": "cctv-systems",
+              "product_count": 74,
+              "children": []
+            },
+            {
+              "id": 350,
+              "name": "Control",
+              "url_key": "control",
+              "url_path": "new-control",
+              "product_count": 878,
+              "children": [
+                {
+                  "id": 860,
+                  "name": "Ammeters & Analog Modules",
+                  "url_key": "ammeters-analog-modules",
+                  "url_path": "new-control/ammeters-analog-modules",
+                  "product_count": 25
+                },
+                {
+                  "id": 407,
+                  "name": "Auxiliary & Accessories",
+                  "url_key": "auxiliary",
+                  "url_path": "new-control/auxiliary",
+                  "product_count": 52
+                },
+                {
+                  "id": 857,
+                  "name": "BACnet Controllers",
+                  "url_key": "bacnet-controllers",
+                  "url_path": "new-control/bacnet-controllers",
+                  "product_count": 1
+                },
+                {
+                  "id": 437,
+                  "name": "Cables & Connectors",
+                  "url_key": "cables-connectors",
+                  "url_path": "new-control/cables-connectors",
+                  "product_count": 20
+                },
+                {
+                  "id": 854,
+                  "name": "Closed Toroids",
+                  "url_key": "closed-toroid",
+                  "url_path": "new-control/closed-toroid",
+                  "product_count": 6
+                },
+                {
+                  "id": 404,
+                  "name": "Contactors & Accessories",
+                  "url_key": "contactors-accessories",
+                  "url_path": "new-control/contactors-accessories",
+                  "product_count": 116
+                },
+                {
+                  "id": 434,
+                  "name": "Displays",
+                  "url_key": "display",
+                  "url_path": "new-control/display",
+                  "product_count": 5
+                },
+                {
+                  "id": 863,
+                  "name": "Ethernet",
+                  "url_key": "ethernet",
+                  "url_path": "new-control/ethernet",
+                  "product_count": 4
+                },
+                {
+                  "id": 458,
+                  "name": "Fuses & Fuse Holders (STI)",
+                  "url_key": "fuses-sti",
+                  "url_path": "new-control/fuses-sti",
+                  "product_count": 35
+                },
+                {
+                  "id": 449,
+                  "name": "Handles & Joysticks",
+                  "url_key": "handles-joysticks",
+                  "url_path": "new-control/handles-joysticks",
+                  "product_count": 11
+                },
+                {
+                  "id": 422,
+                  "name": "Lights - Pilot Lights - Accessories",
+                  "url_key": "pilot-lights-accessories",
+                  "url_path": "new-control/pilot-lights-accessories",
+                  "product_count": 88
+                },
+                {
+                  "id": 839,
+                  "name": "Modular Surge Arresters",
+                  "url_key": "modular-surge-arresters",
+                  "url_path": "new-control/modular-surge-arresters",
+                  "product_count": 10
+                },
+                {
+                  "id": 425,
+                  "name": "Motors",
+                  "url_key": "motors",
+                  "url_path": "new-control/motors",
+                  "product_count": 49
+                },
+                {
+                  "id": 848,
+                  "name": "Over & Under Voltage",
+                  "url_key": "over-under-voltage",
+                  "url_path": "new-control/over-under-voltage",
+                  "product_count": 6
+                },
+                {
+                  "id": 476,
+                  "name": "Power Meters",
+                  "url_key": "power-meters",
+                  "url_path": "new-control/power-meters",
+                  "product_count": 12
+                },
+                {
+                  "id": 455,
+                  "name": "Power Supply",
+                  "url_key": "power-supply",
+                  "url_path": "new-control/power-supply",
+                  "product_count": 13
+                },
+                {
+                  "id": 842,
+                  "name": "Pressure Switches",
+                  "url_key": "pressure-switches",
+                  "url_path": "new-control/pressure-switches",
+                  "product_count": 3
+                },
+                {
+                  "id": 416,
+                  "name": "Relays - Overload - Accessories",
+                  "url_key": "relays-overload-accessories",
+                  "url_path": "new-control/relays-overload-accessories",
+                  "product_count": 123
+                },
+                {
+                  "id": 428,
+                  "name": "Sensors",
+                  "url_key": "sensors",
+                  "url_path": "new-control/sensors",
+                  "product_count": 6
+                },
+                {
+                  "id": 443,
+                  "name": "Sockets",
+                  "url_key": "sockets",
+                  "url_path": "new-control/sockets",
+                  "product_count": 10
+                },
+                {
+                  "id": 485,
+                  "name": "Starters (ATS-ATV-DOL)",
+                  "url_key": "starters-ats-atv-dol",
+                  "url_path": "new-control/starters-ats-atv-dol",
+                  "product_count": 69
+                },
+                {
+                  "id": 419,
+                  "name": "Switches - Push Buttons - Keys - Accessories",
+                  "url_key": "switches-push-buttons-keys-accessories",
+                  "url_path": "new-control/switches-push-buttons-keys-accessories",
+                  "product_count": 119
+                },
+                {
+                  "id": 410,
+                  "name": "Terminals",
+                  "url_key": "terminals",
+                  "url_path": "new-control/terminals",
+                  "product_count": 15
+                },
+                {
+                  "id": 452,
+                  "name": "Timer Delays",
+                  "url_key": "timer-delays",
+                  "url_path": "new-control/timer-delays",
+                  "product_count": 12
+                },
+                {
+                  "id": 470,
+                  "name": "Transformers",
+                  "url_key": "transformers",
+                  "url_path": "new-control/transformers",
+                  "product_count": 35
+                },
+                {
+                  "id": 461,
+                  "name": "Valves & Flanges",
+                  "url_key": "valves-flanges",
+                  "url_path": "new-control/valves-flanges",
+                  "product_count": 3
+                },
+                {
+                  "id": 599,
+                  "name": "Varplus - Modbus - Varset",
+                  "url_key": "varplus-modbus-varset",
+                  "url_path": "new-control/varplus-modbus-varset",
+                  "product_count": 26
+                }
+              ]
+            },
+            {
+              "id": 356,
+              "name": "Busbars",
+              "url_key": "busbars",
+              "url_path": "new-busbars",
+              "product_count": 167,
+              "children": [
+                {
+                  "id": 515,
+                  "name": "Copper Busbars",
+                  "url_key": "copper",
+                  "url_path": "new-busbars/copper",
+                  "product_count": 106
+                },
+                {
+                  "id": 518,
+                  "name": "Tinned Busbars",
+                  "url_key": "tinned",
+                  "url_path": "new-busbars/tinned",
+                  "product_count": 61
+                }
+              ]
+            },
+            {
+              "id": 365,
+              "name": "Enclosures",
+              "url_key": "enclosures-accessories",
+              "url_path": "new-enclosures-accessories",
+              "product_count": 1233,
+              "children": [
+                {
+                  "id": 542,
+                  "name": "Enclosures",
+                  "url_key": "enclosure",
+                  "url_path": "new-enclosures-accessories/enclosure",
+                  "product_count": 220
+                },
+                {
+                  "id": 545,
+                  "name": "Enclosure Accessories",
+                  "url_key": "accessories",
+                  "url_path": "new-enclosures-accessories/accessories",
+                  "product_count": 1013
+                }
+              ]
+            },
+            {
+              "id": 371,
+              "name": "Transformers",
+              "url_key": "transformers",
+              "url_path": "transformers",
+              "product_count": 9,
+              "children": []
+            },
+            {
+              "id": 1587,
+              "name": "E-Mobility",
+              "url_key": "e-mobility",
+              "url_path": "e-mobility",
+              "product_count": 23,
+              "children": []
+            },
+            {
+              "id": 1590,
+              "name": "Solar Products",
+              "url_key": "solar-products",
+              "url_path": "solar-products",
+              "product_count": 31,
+              "children": [
+                {
+                  "id": 1593,
+                  "name": "Solar Inverters",
+                  "url_key": "solar-inverters",
+                  "url_path": "solar-products/solar-inverters",
+                  "product_count": 5
+                },
+                {
+                  "id": 3005,
+                  "name": "Solar Lighting",
+                  "url_key": "solar-lighting",
+                  "url_path": "solar-products/solar-lighting",
+                  "product_count": 8
+                }
+              ]
+            },
+            {
+              "id": 380,
+              "name": "Lighting",
+              "url_key": "lighting",
+              "url_path": "lighting",
+              "product_count": 200,
+              "children": [
+                {
+                  "id": 548,
+                  "name": "Bulkheads",
+                  "url_key": "bulkhead-lights",
+                  "url_path": "lighting/bulkhead-lights",
+                  "product_count": 6
+                },
+                {
+                  "id": 551,
+                  "name": "Emergency Lights",
+                  "url_key": "emergency-lights",
+                  "url_path": "lighting/emergency-lights",
+                  "product_count": 15
+                },
+                {
+                  "id": 899,
+                  "name": "Motion Sensors",
+                  "url_key": "motion-sensors",
+                  "url_path": "lighting/motion-sensors",
+                  "product_count": 14
+                },
+                {
+                  "id": 2501,
+                  "name": "Highbays",
+                  "url_key": "high-bay-lights",
+                  "url_path": "lighting/high-bay-lights",
+                  "product_count": 14
+                },
+                {
+                  "id": 2504,
+                  "name": "Floodlights",
+                  "url_key": "floodlights",
+                  "url_path": "lighting/floodlights",
+                  "product_count": 21
+                },
+                {
+                  "id": 2507,
+                  "name": "Waterproof",
+                  "url_key": "waterproof-lights",
+                  "url_path": "lighting/waterproof-lights",
+                  "product_count": 10
+                },
+                {
+                  "id": 2510,
+                  "name": "Track lights",
+                  "url_key": "track-lights",
+                  "url_path": "lighting/track-lights",
+                  "product_count": 8
+                },
+                {
+                  "id": 2513,
+                  "name": "LED Spots",
+                  "url_key": "spot-lights",
+                  "url_path": "lighting/spot-lights",
+                  "product_count": 5
+                },
+                {
+                  "id": 2516,
+                  "name": "LED Tubes",
+                  "url_key": "led-tubes-t8",
+                  "url_path": "lighting/led-tubes-t8",
+                  "product_count": 6
+                },
+                {
+                  "id": 2522,
+                  "name": "A60 Bulbs",
+                  "url_key": "a60-bulbs",
+                  "url_path": "lighting/a60-bulbs",
+                  "product_count": 8
+                },
+                {
+                  "id": 2525,
+                  "name": "Downlights",
+                  "url_key": "downlights",
+                  "url_path": "lighting/downlights",
+                  "product_count": 44
+                },
+                {
+                  "id": 2528,
+                  "name": "Battens",
+                  "url_key": "battens",
+                  "url_path": "lighting/battens",
+                  "product_count": 1
+                },
+                {
+                  "id": 2531,
+                  "name": "Panels",
+                  "url_key": "panel-lights",
+                  "url_path": "lighting/panel-lights",
+                  "product_count": 13
+                },
+                {
+                  "id": 2534,
+                  "name": "DL Stick Lamps",
+                  "url_key": "dl-stick-lights",
+                  "url_path": "lighting/dl-stick-lights",
+                  "product_count": 9
+                },
+                {
+                  "id": 2519,
+                  "name": "LED Candles and Lusters",
+                  "url_key": "candle-lustre-lights",
+                  "url_path": "lighting/candle-lustre-lights",
+                  "product_count": 2
+                },
+                {
+                  "id": 2588,
+                  "name": "Spotlights",
+                  "url_key": "spotlights",
+                  "url_path": "lighting/spotlights",
+                  "product_count": 3
+                },
+                {
+                  "id": 2630,
+                  "name": "Street Lights",
+                  "url_key": "street-lights",
+                  "url_path": "lighting/street-lights",
+                  "product_count": 6
+                },
+                {
+                  "id": 2633,
+                  "name": "Wall Mounted",
+                  "url_key": "wall-mounted",
+                  "url_path": "lighting/wall-mounted",
+                  "product_count": 0
+                },
+                {
+                  "id": 2932,
+                  "name": "Canopies",
+                  "url_key": "canopies",
+                  "url_path": "lighting/canopies",
+                  "product_count": 1
+                },
+                {
+                  "id": 2996,
+                  "name": "Solar Powered",
+                  "url_key": "solars",
+                  "url_path": "lighting/solars",
+                  "product_count": 15
+                },
+                {
+                  "id": 2999,
+                  "name": "Uplights",
+                  "url_key": "uplights",
+                  "url_path": "lighting/uplights",
+                  "product_count": 2
+                },
+                {
+                  "id": 3011,
+                  "name": "Weatherproof",
+                  "url_key": "weatherproof",
+                  "url_path": "lighting/weatherproof",
+                  "product_count": 1
+                }
+              ]
+            },
+            {
+              "id": 2470,
+              "name": "Tools & Equipment",
+              "url_key": "tools-equipments",
+              "url_path": "tools-equipments",
+              "product_count": 4353,
+              "children": [
+                {
+                  "id": 1669,
+                  "name": "Hand Tools",
+                  "url_key": "hand-tools",
+                  "url_path": "tools-equipments/hand-tools",
+                  "product_count": 3434
+                },
+                {
+                  "id": 1702,
+                  "name": "Power Tools",
+                  "url_key": "power-tools",
+                  "url_path": "tools-equipments/power-tools",
+                  "product_count": 249
+                },
+                {
+                  "id": 2440,
+                  "name": "Threading & Pipe Fabrication",
+                  "url_key": "threading-pipe-fabrication",
+                  "url_path": "tools-equipments/threading-pipe-fabrication",
+                  "product_count": 222
+                },
+                {
+                  "id": 2041,
+                  "name": "Cable Termination & Bending",
+                  "url_key": "cable-termination-bending",
+                  "url_path": "tools-equipments/cable-termination-bending",
+                  "product_count": 241
+                },
+                {
+                  "id": 893,
+                  "name": "Measurement & Testing Tools",
+                  "url_key": "measurement-testing-tools",
+                  "url_path": "tools-equipments/measurement-testing-tools",
+                  "product_count": 165
+                },
+                {
+                  "id": 1729,
+                  "name": "Safety & Security",
+                  "url_key": "safety-security",
+                  "url_path": "tools-equipments/safety-security",
+                  "product_count": 42
+                }
+              ]
+            },
+            {
+              "id": 3008,
+              "name": "Reward Store",
+              "url_key": "gift-items",
+              "url_path": "gift-items",
+              "product_count": 13,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
